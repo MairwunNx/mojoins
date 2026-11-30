@@ -22,7 +22,7 @@ repositories {
 dependencies {
   compileOnly("io.papermc.paper:paper-api:26.3.build.271-stable")
   compileOnly("me.clip:placeholderapi:2.12.3")
-  compileOnly("com.djrapitops:plan-api:5.9-R1.3")
+  compileOnly("com.djrapitops:plan-api:5.9-R1.4")
   compileOnly("io.github.miniplaceholders:miniplaceholders-api:3.2.0")
   implementation("org.jetbrains.kotlinx:kotlinx-serialization-core:1.13.0")
   implementation("com.charleskorn.kaml:kaml:0.104.0")
