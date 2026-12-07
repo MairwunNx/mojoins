@@ -20,16 +20,16 @@ repositories {
 }
 
 dependencies {
-  compileOnly("io.papermc.paper:paper-api:26.3.build.271-stable")
+  compileOnly("io.papermc.paper:paper-api:26.3.build.273-stable")
   compileOnly("me.clip:placeholderapi:2.12.3")
-  compileOnly("com.djrapitops:plan-api:5.9-R1.4")
+  compileOnly("com.djrapitops:plan-api:5.9-R1.5")
   compileOnly("io.github.miniplaceholders:miniplaceholders-api:3.2.0")
   implementation("org.jetbrains.kotlinx:kotlinx-serialization-core:1.13.0")
   implementation("com.charleskorn.kaml:kaml:0.104.0")
   implementation("com.maxmind.db:maxmind-db:4.2.0")
   implementation("org.bstats:bstats-bukkit:3.2.1")
 
-  testImplementation("io.papermc.paper:paper-api:26.3.build.271-stable")
+  testImplementation("io.papermc.paper:paper-api:26.3.build.273-stable")
   testImplementation(kotlin("test"))
   testImplementation(platform("org.junit:junit-bom:6.1.3"))
   testImplementation("org.junit.jupiter:junit-jupiter")
