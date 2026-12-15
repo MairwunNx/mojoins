@@ -43,3 +43,5 @@ The [wiki](https://github.com/MairwunNx/mojoins/wiki) walks you through everythi
 ---
 
 [IP Geolocation by DB-IP](https://db-ip.com), licensed under CC BY 4.0.
+
+> Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
