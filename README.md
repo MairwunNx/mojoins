@@ -7,28 +7,23 @@
   <a href="https://hangar.papermc.io/MairwunNx/MoJoins"><img alt="Hangar" src="https://img.shields.io/hangar/dt/MoJoins?label=Hangar&color=1E88E5"></a>
   <a href="https://www.curseforge.com/projects/1766153"><img alt="CurseForge" src="https://img.shields.io/curseforge/dt/1766153?logo=curseforge&label=CurseForge&color=F16436"></a>
   <a href="https://github.com/MairwunNx/mojoins/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/MairwunNx/mojoins?label=release"></a>
-  <img alt="Paper 26.3" src="https://img.shields.io/badge/Paper-26.3-F7CF0D">
-  <img alt="Java 25" src="https://img.shields.io/badge/Java-25-E76F00">
   <a href="https://github.com/MairwunNx/mojoins/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/MairwunNx/mojoins/build.yml?branch=master&label=build"></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/MairwunNx/mojoins"></a>
 </p>
 
-🎉 **Mo’Joins** greets players on Paper servers in their own language. It replaces the vanilla join and quit lines with your text, welcomes newcomers personally, and marks each join with a sound and a ring of particles.
+**Mo’Joins** greets players on Paper servers in their own language. It replaces the vanilla join and quit lines with your text, welcomes newcomers personally, and marks each join with a sound and a ring of particles.
 
 [Русская версия](https://github.com/MairwunNx/mojoins/blob/master/README.RU.md)
 
-[![Play on Moonlands: pure vanilla, hard mobs, AI, claims. minecraft.mairwunnx.com](https://raw.githubusercontent.com/MairwunNx/mojoins/master/media/og-adv-image.png)](https://minecraft.mairwunnx.com)
-
 ## What you get
 
-- 🌍 **Every player reads their own language.** Mo’Joins picks it by the player’s country or their game language: English, Russian, Spanish, Portuguese, and German come bundled, and you can add more.
-- 📨 **A line for every moment:** a join line, a personal welcome on the first join, a “say hi” line for everyone else, and a quit line, all in MiniMessage.
-- ✨ **Sounds, a ring of particles, and an optional firework** whose blast hurts nobody.
-- 🗣️ **Players choose for themselves:** `/mojoins language` lists the languages, each a click away.
-- 🤫 **Silent joins for admins,** and vanished players join and leave without a trace.
-- 🧩 **Works with PlaceholderAPI, MiniPlaceholders, and Plan,** all optional.
-- 🔒 **No account, no data sent out:** the country database lives on your server.
-- ⚙️ **`/mojoins reload`** applies changes without a restart.
+- **Every player reads their own language.** Mo’Joins picks it by the player’s country or their game language: English, Russian, Spanish, Portuguese, and German come bundled, and you can add more.
+- **A line for every moment:** a join line, a personal welcome on the first join, a “say hi” line for everyone else, and a quit line, all in MiniMessage.
+- **Sounds, a ring of particles, and an optional firework** whose blast hurts nobody.
+- **Players choose for themselves:** `/mojoins language` lists the languages, each a click away.
+- **Silent joins for admins,** and vanished players join and leave without a trace.
+- **Integrations:** PlaceholderAPI, MiniPlaceholders, and Plan, all optional.
+- **No account:** the country database lives on your server, and lookups never leave it.
+- **`/mojoins reload`** applies changes without a restart.
 
 <p align="center"><img src="https://raw.githubusercontent.com/MairwunNx/mojoins/master/media/screenshots/first-join.gif" width="760" alt="Kenji joins for the first time: “Kenji joined for the first time. Say hi!” in chat, a ring of particles, and a firework over him">
   <br><sub>A newcomer joins: the line in chat, a ring of particles, and a firework</sub></p>
@@ -46,6 +41,10 @@ The [wiki](https://github.com/MairwunNx/mojoins/wiki) has the manual.
 **For players and server owners:** [Installation](https://github.com/MairwunNx/mojoins/wiki/Installation) · [First steps](https://github.com/MairwunNx/mojoins/wiki/First-steps) · [How a player gets their language](https://github.com/MairwunNx/mojoins/wiki/How-a-player-gets-their-language) · [Adding a language](https://github.com/MairwunNx/mojoins/wiki/Adding-a-language) · [Commands and permissions](https://github.com/MairwunNx/mojoins/wiki/Commands-and-permissions) · [Messages](https://github.com/MairwunNx/mojoins/wiki/Messages) · [Configuration](https://github.com/MairwunNx/mojoins/wiki/Configuration) · [PlaceholderAPI](https://github.com/MairwunNx/mojoins/wiki/PlaceholderAPI) · [MiniPlaceholders](https://github.com/MairwunNx/mojoins/wiki/MiniPlaceholders) · [Plan](https://github.com/MairwunNx/mojoins/wiki/Plan) · [FAQ](https://github.com/MairwunNx/mojoins/wiki/FAQ)
 
 **For developers:** [Building from source](https://github.com/MairwunNx/mojoins/wiki/Building-from-source) · [Stack and architecture](https://github.com/MairwunNx/mojoins/wiki/Stack-and-architecture) · [AI involvement](https://github.com/MairwunNx/mojoins/wiki/AI-involvement) · [Releasing](https://github.com/MairwunNx/mojoins/wiki/Releasing)
+
+## Try it live
+
+Mo’Joins runs on Moonlands, my hard survival server. Join at `minecraft.mairwunnx.com` and see it greet you.
 
 ## Related projects
 
@@ -65,8 +64,9 @@ The [wiki](https://github.com/MairwunNx/mojoins/wiki) has the manual.
 
 ## Content disclosures
 
-- 🤖 **AI-generated code.** AI agents wrote much of the code.
-- 🌍 **Languages by country** come from a DB-IP database the server downloads, and the lookup stays on the server.
-- No generative AI, telemetry, paid features, or ads.
+- **AI-generated code.** AI agents wrote much of the code.
+- **Languages by country** come from a DB-IP database the server downloads, and the lookup stays on the server.
+- **Usage statistics.** bStats gets counts of players’ languages, how each was picked, and first joins every 30 minutes, with no player names. `metrics: false` in `config.yml` turns it off.
+- No generative AI, paid features, or ads.
 
 > Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
