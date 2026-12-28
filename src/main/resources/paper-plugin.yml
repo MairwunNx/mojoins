@@ -1,7 +1,7 @@
 name: MoJoins
 version: '${version}'
 main: ru.mairwunnx.mojoins.MoJoinsPlugin
-api-version: '26.3'
+api-version: '26.4.1'
 load: POSTWORLD
 authors: [ MairwunNx ]
 description: "Join and quit messages in each player’s language, picked by their IP: a welcome for newcomers, sounds, particles, and an optional firework."

@@ -2,6 +2,10 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field. The same notes go to GitHub and Modrinth.
 
+## 2.5.0
+
+- Runs on Paper 26.4.1, built against its beta build 93. Servers still on 26.3 can keep 2.4.5.
+
 ## 2.4.5
 
 - Built against Paper API 26.3 build 277. Nothing changes in how the plugin works.

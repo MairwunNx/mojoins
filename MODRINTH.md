@@ -20,7 +20,7 @@
 
 ## Get started
 
-1. Put the jar in `plugins/` on Paper 26.3 or a fork, like Purpur, with Java 25. With [itzg/minecraft-server](https://docker-minecraft-server.readthedocs.io), add `mojoins` to `MODRINTH_PROJECTS` instead.
+1. Put the jar in `plugins/` on Paper 26.4.1 or a fork, like Purpur, with Java 25. With [itzg/minecraft-server](https://docker-minecraft-server.readthedocs.io), add `mojoins` to `MODRINTH_PROJECTS` instead.
 2. Restart the server, join, and see your line greet you.
 3. Change it in `plugins/MoJoins/lang/en.yml` and run `/mojoins reload`.
 

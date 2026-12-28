@@ -31,7 +31,7 @@
 ## Как начать
 
 1. Скачайте jar с [Modrinth](https://modrinth.com/plugin/mojoins), [Hangar](https://hangar.papermc.io/MairwunNx/MoJoins) или [GitHub](https://github.com/MairwunNx/mojoins/releases/latest/download/mojoins.jar) либо добавьте `mojoins` в `MODRINTH_PROJECTS` в [itzg/minecraft-server](https://docker-minecraft-server.readthedocs.io).
-2. Положите его в `plugins/` на Paper 26.3 с Java 25 и перезапустите сервер.
+2. Положите его в `plugins/` на Paper 26.4.1 с Java 25 и перезапустите сервер.
 3. Зайдите — и строка поприветствует вас. Как её поменять, рассказывает страница [First steps](https://github.com/MairwunNx/mojoins/wiki/First-steps).
 
 ## Документация

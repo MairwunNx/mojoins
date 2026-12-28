@@ -1,6 +1,6 @@
 # Mo’Joins: notes for AI agents
 
-A Paper 26.3 plugin that replaces join and quit lines with configured MiniMessage text, each player reading it in their own language, picked by IP. README.md is the shop window (README.RU.md its Russian copy); the GitHub wiki (MairwunNx/mojoins.wiki) is the manual for server owners and developers. Moonlands, the owner's server (MairwunNx/minecraft), runs it.
+A Paper 26.4.1 plugin that replaces join and quit lines with configured MiniMessage text, each player reading it in their own language, picked by IP. README.md is the shop window (README.RU.md its Russian copy); the GitHub wiki (MairwunNx/mojoins.wiki) is the manual for server owners and developers. Moonlands, the owner's server (MairwunNx/minecraft), runs it.
 
 ## Talking to the owner
 
@@ -43,14 +43,14 @@ A Paper 26.3 plugin that replaces join and quit lines with configured MiniMessag
 ## Building and testing
 
 - `./gradlew build` runs the tests and builds `build/libs/mojoins-<version>.jar`, shaded and relocated under `ru.mairwunnx.mojoins.libs`. JDK 25; Gradle provisions it through the foojay resolver.
-- There is no MockBukkit for Paper 26.3; tests cover the pure parts. The rest runs on a real Paper; see “Checking a change”.
+- There is no MockBukkit for Paper 26.4.1; tests cover the pure parts. The rest runs on a real Paper; see “Checking a change”.
 
 ## Checking a change
 
 1. `./gradlew build`: the tests and the jar.
 2. A real Paper with the jar, started and stopped by the script, which fails on any error about the plugin:
    ```sh
-   python3 -I .claude/scripts/paper_smoke.py --game 26.3 --plugin build/libs/mojoins-dev.jar --modrinth placeholderapi --modrinth plan --jar https://cdn.modrinth.com/data/HQyibRsN/versions/N2WfJ0ll/MiniPlaceholders-Paper-3.2.0.jar --command "miniplaceholders expansions" --expect "PlaceholderAPI found" --expect "Plan found" --expect "MiniPlaceholders found" --ignore "Plan\] Failed to enable geolocation"
+   python3 -I .claude/scripts/paper_smoke.py --game 26.4.1 --plugin build/libs/mojoins-dev.jar --jar https://cdn.modrinth.com/data/lKEzGugV/versions/pIvQcXW8/PlaceholderAPI-2.12.3.jar --modrinth plan --jar https://cdn.modrinth.com/data/HQyibRsN/versions/N2WfJ0ll/MiniPlaceholders-Paper-3.2.0.jar --command "miniplaceholders expansions" --expect "PlaceholderAPI found" --expect "Plan found" --expect "MiniPlaceholders found" --ignore "Plan\] Failed to enable geolocation"
    ```
    Pass `--game` the version the project targets, and `--build` to pin a Paper build. The script downloads Paper and Modrinth plugins into `~/.cache/paper-smoke` and keeps the server folder when something fails.
 3. Join, first-join, and quit lines need a game client: after a release reaches Moonlands, the owner joins and leaves once. `/mojoins` in the console shows the language picked for a player.
@@ -64,8 +64,8 @@ A Paper 26.3 plugin that replaces join and quit lines with configured MiniMessag
 Where the versions live, for `/update-deps` and `/update-minecraft` (both in `.claude/skills/`, the same files in every project of the family):
 
 - The game: `io.papermc.paper:paper-api` (twice: `compileOnly` and `testImplementation`), `gameVersions` (Modrinth) and `platformVersions` (Hangar) in `build.gradle.kts`, and `api-version` in `src/main/resources/paper-plugin.yml`.
-- PlaceholderAPI: `compileOnly("me.clip:placeholderapi:…")`, from `repo.extendedclip.com`.
-- MiniPlaceholders: `compileOnly("io.github.miniplaceholders:miniplaceholders-api:…")` from Maven Central. Its Paper jar on Modrinth lagged a game version behind (3.2.0 lists up to 26.2 and runs on 26.3), so the check passes the jar's URL with `--jar` instead of `--modrinth`.
+- PlaceholderAPI: `compileOnly("me.clip:placeholderapi:…")`, from `repo.extendedclip.com`. Its 2.12.3 jar on Modrinth lists 26.4, not 26.4.1, and runs on 26.4.1, so the check passes the jar's URL with `--jar`.
+- MiniPlaceholders: `compileOnly("io.github.miniplaceholders:miniplaceholders-api:…")` from Maven Central. Its Paper jar on Modrinth lagged a game version behind (3.2.0 lists up to 26.2 and runs on 26.4.1), so the check passes the jar's URL with `--jar` instead of `--modrinth`.
 - Plan: `compileOnly("com.djrapitops:plan-api:…")`, from `repo.playeranalytics.net`. The API can run ahead of the Plan servers run: `PlanData` checks capabilities, and graphs and statistics (API 5.9) stay unused until a released Plan has them.
 - Java: `jvmToolchain` in `build.gradle.kts`, the foojay resolver in `settings.gradle.kts`, and CI's `setup-java`.
 - Gradle in `gradle/wrapper/gradle-wrapper.properties`; Kotlin and the Gradle plugins in the `plugins` block; libraries in `dependencies`.
@@ -101,4 +101,4 @@ Short one-line imperative English messages, one logical change per commit: “Pi
 
 ## Hangar
 
-The project is `MairwunNx/MoJoins` on hangar.papermc.io, MIT, created 2026-10-13. The “Release” workflow has a `hangar` switch, off by default: on, it runs `./gradlew publishPluginPublicationToHangar`, which uploads the jar to the Release channel for Paper 26.3. The release syncs the project page from MODRINTH.md (`syncAllPluginPublicationPagesToHangar`). It uses the `HANGAR_TOKEN` secret; locally the same key is in `~/.secrets/cloud.env`. The key (made 2026-10-13 with `create_version`) uploads versions; project settings, the page, and the icon are edited on the site. The first version of a new Hangar project can't go through the API (it answers 404 until the project has one), so it went through the website. Never put the key in the repo.
+The project is `MairwunNx/MoJoins` on hangar.papermc.io, MIT, created 2026-10-13. The “Release” workflow has a `hangar` switch, off by default: on, it runs `./gradlew publishPluginPublicationToHangar`, which uploads the jar to the Release channel for Paper 26.4.1. The release syncs the project page from MODRINTH.md (`syncAllPluginPublicationPagesToHangar`). It uses the `HANGAR_TOKEN` secret; locally the same key is in `~/.secrets/cloud.env`. The key (made 2026-10-13 with `create_version`) uploads versions; project settings, the page, and the icon are edited on the site. The first version of a new Hangar project can't go through the API (it answers 404 until the project has one), so it went through the website. Never put the key in the repo.
